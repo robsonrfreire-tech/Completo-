@@ -1,0 +1,1 @@
+Placeholder iOS folder. Ensure a full Flutter ios/ directory if Codemagic requires it.
